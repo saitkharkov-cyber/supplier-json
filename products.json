@@ -542,7 +542,7 @@
     "title": "Підлогово-стельовий інверторний кондиціонер NCCSI24EH1eu/NOI24EH1eu",
     "meta_description": "Кондиціонер інверторний NC clima NCCSI24EH1eu/NOI24EH1eu купити на офіційному сайт ТМ НС Кліма\r\n✅ Потужність 7,33 кВт ✅ Тип: Підлогово-стельовий ✅ Офіційна гарантія 24 місяці",
     "price": 87000,
-    "stock_status": "outofstock",
+    "stock_status": "instock",
     "categories": [
       "napivpromyslovi",
       "pidlogovo-steliovi"
@@ -1070,7 +1070,7 @@
     "title": "Канальний інверторний кондиціонер NCDSI24EH1eu/NOI24EH1eu",
     "meta_description": "Кондиціонер неінверторний NC clima NCDSI24EH1eu/NOI24EH1eu купити на офіційному сайт ТМ НС кліма\r\n✅ Потужність 7,88 кВт ✅ Тип: Канальний  ✅ Офіційна гарантія 24 місяці ✅ Вбудований дренажний насос",
     "price": 83000,
-    "stock_status": "outofstock",
+    "stock_status": "instock",
     "categories": [
       "napivpromyslovi",
       "kanalni"
@@ -1594,7 +1594,7 @@
     "title": "Портативний кондиціонер NCI12OMPLw0 Мобільна система кондиціонування NC clima",
     "meta_description": "NC clima NCI12OMPLw0 - мобільний кондиціонер, призначений для охолодження та обігріву приміщень площею до 35 кв.м. ❄️ Пересувна портативна система ? Клас енергоефективності на холод А ⚡️ на тепло А+ ? Офіційна гарантія 24 місяці",
     "price": 19999,
-    "stock_status": "outofstock",
+    "stock_status": "instock",
     "categories": [
       "pobutovi-kondytsionery",
       "mobilni",
@@ -3165,7 +3165,7 @@
     "title": "Внутрішній блок настінного типу NC clima NCI24EHBIw1eu2 для мульти-спліт системи Birmingham 2.5",
     "meta_description": "➤➤➤ Внутрішній блок настінного типу NC clima NCI24EHBIw1eu2 серії Birmingham 2.5 для мульти-спліт систем. Призначений для приміщень до 70 м², забезпечує максимальну продуктивність, ефективне охолодження та обігрів, рівномірний повітряний потік і стабільну",
     "price": 22999,
-    "stock_status": "outofstock",
+    "stock_status": "instock",
     "categories": [
       "multy-split-systemy"
     ],
@@ -3189,7 +3189,7 @@
     "title": "NC clima Birmingham 2.5 NCI24EHBIw1eu2/NCO24EHLIw1eu",
     "meta_description": "➤➤➤ NC clima Birmingham 2.5 NCI24EHBIw1eu2/NCO24EHLIw1eu ❆ Інверторний кондиціонер від англійського бренду ❆ Зимовий комплект ☑ Розрахований на площу до 70 кв. м.  ★ Безкоштовна доставка 1-3 дні по Україні ☀ Офіційний сервіс - 24 місяці ☆ Довічна гарантія",
     "price": 53999,
-    "stock_status": "outofstock",
+    "stock_status": "instock",
     "categories": [
       "pobutovi-kondytsionery",
       "invertorni",
@@ -3212,6 +3212,33 @@
       "https://nc-clima.in.ua/image/cache/webp/catalog/rac/birmingham 2-5/27-1000x1000.webp",
       "https://nc-clima.in.ua/image/cache/webp/catalog/rac/birmingham 2-5/29-1000x1000.webp",
       "https://nc-clima.in.ua/image/cache/webp/catalog/rac/birmingham 2-5/59-1000x1000.webp"
+    ]
+  },
+  {
+    "sku": "0108110066-100446777",
+    "url": "https://nc-clima.in.ua/nci24ehdiw1eu",
+    "title": "Внутрішній блок кондиціонера NC clima Derby NCI24EHDIw1eu для мульти-спліт системи до 70 м²",
+    "meta_description": "▶▶▶ Високопродуктивний внутрішній блок NC clima Derby NCI24EHDIw1eu для приміщень до 70 м². Рішення для великих просторів: стабільне охолодження та обігрів, робота в мульти-спліт системі (2–5 блоків), ефективність і надійність при температурах до -23°C ✶ ",
+    "price": 16999,
+    "stock_status": "instock",
+    "categories": [
+      "multy-split-systemy"
+    ],
+    "attributes": {
+      "pa_square": "до 70",
+      "pa_invertor": "Так",
+      "pa_typ": "Мульти-спліт системи",
+      "pa_potuzhnist": "24.5",
+      "pa_brands": "NC clima"
+    },
+    "images": [
+      "https://nc-clima.in.ua/image/catalog/rac/derby/72.jpg",
+      "https://nc-clima.in.ua/image/cache/webp/catalog/rac/derby/73-1000x1000.webp",
+      "https://nc-clima.in.ua/image/cache/webp/catalog/rac/derby/75-1000x1000.webp",
+      "https://nc-clima.in.ua/image/cache/webp/catalog/rac/derby/74-1000x1000.webp",
+      "https://nc-clima.in.ua/image/cache/webp/catalog/rac/derby/69-1000x1000.webp",
+      "https://nc-clima.in.ua/image/cache/webp/catalog/rac/derby/70-1000x1000.webp",
+      "https://nc-clima.in.ua/image/cache/webp/catalog/rac/derby/118-1000x1000.webp"
     ]
   },
   {
@@ -3872,7 +3899,7 @@
     "title": "Касетний інверторний кондиціонер NCTSI24EH1eu/NOI24EH1eu/NCP-24-60EHeu",
     "meta_description": "Інверторний кондиціонер NC clima NCTSI24EH1eu/NOI24EH1eu/NCP-24-60EHeu на офіційному сайт ТМ НС кліма\r\n✅ Потужність 7,03 кВт ✅ Тип: Касетний ✅ R32 Фреон ✅ Офіційна гарантія 24 місяці",
     "price": 90000,
-    "stock_status": "instock",
+    "stock_status": "outofstock",
     "categories": [
       "napivpromyslovi",
       "kasetni"
